@@ -1,15 +1,15 @@
 {
   "title": "FX Mission Control",
-  "updatedAt": "2026-12-26T04:01:45.285Z",
+  "updatedAt": "2026-12-26T13:14:38.000Z",
   "projects": [
     {
       "id": "puget-roots-2d-full",
       "name": "Puget Roots 2D Full (Seamless 100×41)",
-      "status": "IN PROGRESS",
-      "statusNote": "Live @ d5d3466 · Bridge Layering Fix in progress",
-      "overall": 55,
-      "eta": "~8–10 min",
-      "liveRef": "d5d3466",
+      "status": "LIVE",
+      "statusNote": "COMPLETE · Live @ e1831fe (Cedar Lane & South Woods bridge fix)",
+      "overall": 100,
+      "eta": "COMPLETE",
+      "liveRef": "e1831fe",
       "stages": [
         {
           "id": "startup-hotbar",
@@ -24,12 +24,12 @@
         {
           "id": "bridge-layering",
           "name": "Cedar Lane & South Woods Bridge Layering Fix",
-          "progress": 60
+          "progress": 100
         },
         {
           "id": "ui-qa",
           "name": "UI/UX & QA Verification",
-          "progress": 0
+          "progress": 100
         }
       ]
     },
@@ -37,7 +37,7 @@
       "id": "marquee-everett-chores",
       "name": "Marquee · Everett Weekly Chore Tracker",
       "status": "LIVE",
-      "statusNote": "COMPLETE · Live at fxgaming.github.io/marquee-chores",
+      "statusNote": "COMPLETE · Live @ 02b52dd (Nightly Dishes + Fran & Sofa 50/50 schedule)",
       "overall": 100,
       "eta": "COMPLETE",
       "liveRef": "marquee-chores",
@@ -49,7 +49,7 @@
         },
         {
           "id": "html-pdf",
-          "name": "HTML Build + 85% Weekly Goal Bar + End-of-Week PDF",
+          "name": "HTML Build + 85% Goal Bar + Nightly Dishes + Fran & Sofa 50/50 Schedule",
           "progress": 100
         },
         {
@@ -88,10 +88,10 @@
       "links": [
         {
           "id": "pr-2d-full",
-          "title": "Puget Roots 2D Seamless Full Build (d5d3466)",
-          "url": "https://fxgaming.github.io/puget-roots-2d-full/?v=d5d3466",
-          "badge": "d5d3466",
-          "note": "Latest 2D seamless full build (4-beat live-world startup, hotbar touch fix, 100×41 map)"
+          "title": "Puget Roots 2D Seamless Full Build (e1831fe)",
+          "url": "https://fxgaming.github.io/puget-roots-2d-full/?v=e1831fe",
+          "badge": "e1831fe",
+          "note": "Latest 2D seamless full build (Cedar Lane & South Woods bridge fix, unclipped Creek Bridge CTA, 100×41 map)"
         },
         {
           "id": "pr-25d",
@@ -140,7 +140,7 @@
           "title": "Puget Roots 2D Full Repo",
           "url": "https://github.com/fxgaming/puget-roots-2d-full",
           "badge": "43430c9",
-          "note": "Live 2D full GitHub Pages repo (43430c9)"
+          "note": "Live 2D full GitHub Pages repo (54989d8)"
         },
         {
           "id": "repo-25d",
@@ -336,7 +336,7 @@
           "title": "Marquee · Everett Weekly Chore Tracker",
           "url": "https://fxgaming.github.io/marquee-chores/",
           "badge": "LIVE",
-          "note": "Live weekly chore tracker app"
+          "note": "Live weekly chore tracker (Nightly Dishes + Fran & Sofa 50/50 auto-schedule)"
         },
         {
           "id": "marquee-repo",
