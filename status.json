@@ -1,15 +1,15 @@
 {
   "title": "FX Mission Control",
-  "updatedAt": "2026-12-26T13:14:38.000Z",
+  "updatedAt": "2026-12-26T15:04:35.000Z",
   "projects": [
     {
       "id": "puget-roots-2d-full",
       "name": "Puget Roots 2D Full (Seamless 100×41)",
       "status": "LIVE",
-      "statusNote": "COMPLETE · Live @ e1831fe (Cedar Lane & South Woods bridge fix)",
+      "statusNote": "COMPLETE · Live @ cccc2c2 (UI/graphics polish, Bag fix & flush bridge banks)",
       "overall": 100,
       "eta": "COMPLETE",
-      "liveRef": "e1831fe",
+      "liveRef": "cccc2c2",
       "stages": [
         {
           "id": "startup-hotbar",
@@ -88,10 +88,10 @@
       "links": [
         {
           "id": "pr-2d-full",
-          "title": "Puget Roots 2D Seamless Full Build (e1831fe)",
-          "url": "https://fxgaming.github.io/puget-roots-2d-full/?v=e1831fe",
-          "badge": "e1831fe",
-          "note": "Latest 2D seamless full build (Cedar Lane & South Woods bridge fix, unclipped Creek Bridge CTA, 100×41 map)"
+          "title": "Puget Roots 2D Seamless Full Build (cccc2c2)",
+          "url": "https://fxgaming.github.io/puget-roots-2d-full/?v=cccc2c2",
+          "badge": "cccc2c2",
+          "note": "Latest 2D seamless full build (cccc2c2 UI/graphics polish, Bag fix & flush creek banks)"
         },
         {
           "id": "pr-25d",
@@ -140,7 +140,7 @@
           "title": "Puget Roots 2D Full Repo",
           "url": "https://github.com/fxgaming/puget-roots-2d-full",
           "badge": "43430c9",
-          "note": "Live 2D full GitHub Pages repo (54989d8)"
+          "note": "Live 2D full GitHub Pages repo (58f3497)"
         },
         {
           "id": "repo-25d",
