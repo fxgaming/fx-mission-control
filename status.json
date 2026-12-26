@@ -1,0 +1,359 @@
+{
+  "title": "FX Mission Control",
+  "updatedAt": "2026-12-26T04:01:45.285Z",
+  "projects": [
+    {
+      "id": "puget-roots-2d-full",
+      "name": "Puget Roots 2D Full (Seamless 100×41)",
+      "status": "IN PROGRESS",
+      "statusNote": "Live @ d5d3466 · Bridge Layering Fix in progress",
+      "overall": 55,
+      "eta": "~8–10 min",
+      "liveRef": "d5d3466",
+      "stages": [
+        {
+          "id": "startup-hotbar",
+          "name": "Live 4-Beat Startup & Hotbar Fix",
+          "progress": 100
+        },
+        {
+          "id": "bridge-audit",
+          "name": "Full-Map Bridge Audit",
+          "progress": 100
+        },
+        {
+          "id": "bridge-layering",
+          "name": "Cedar Lane & South Woods Bridge Layering Fix",
+          "progress": 60
+        },
+        {
+          "id": "ui-qa",
+          "name": "UI/UX & QA Verification",
+          "progress": 0
+        }
+      ]
+    },
+    {
+      "id": "marquee-everett-chores",
+      "name": "Marquee · Everett Weekly Chore Tracker",
+      "status": "LIVE",
+      "statusNote": "COMPLETE · Live at fxgaming.github.io/marquee-chores",
+      "overall": 100,
+      "eta": "COMPLETE",
+      "liveRef": "marquee-chores",
+      "stages": [
+        {
+          "id": "floor-plan",
+          "name": "Exact Stepped Floor Plan Spec",
+          "progress": 100
+        },
+        {
+          "id": "html-pdf",
+          "name": "HTML Build + 85% Weekly Goal Bar + End-of-Week PDF",
+          "progress": 100
+        },
+        {
+          "id": "visual-signoff",
+          "name": "UI/UX Visual Sign-Off",
+          "progress": 100
+        },
+        {
+          "id": "live-publish",
+          "name": "Live Publish",
+          "progress": 100
+        }
+      ]
+    },
+    {
+      "id": "rocket-3in",
+      "name": "3-Inch 3D-Printable Rocket Project",
+      "status": "PAUSED",
+      "statusNote": "Phase 1 STL & Schematics ready, paused until go-ahead",
+      "overall": 100,
+      "eta": "On Hold",
+      "stages": [
+        {
+          "id": "phase1-stl",
+          "name": "Phase 1 STL & Schematics",
+          "progress": 100
+        }
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "id": "puget-playable",
+      "name": "Puget Roots — Live Playable Builds & Demos",
+      "defaultExpanded": true,
+      "links": [
+        {
+          "id": "pr-2d-full",
+          "title": "Puget Roots 2D Seamless Full Build (d5d3466)",
+          "url": "https://fxgaming.github.io/puget-roots-2d-full/?v=d5d3466",
+          "badge": "d5d3466",
+          "note": "Latest 2D seamless full build (4-beat live-world startup, hotbar touch fix, 100×41 map)"
+        },
+        {
+          "id": "pr-25d",
+          "title": "Puget Roots 2.5D HD-2D Mama's Acre Demo",
+          "url": "https://fxgaming.github.io/puget-roots-25d-demo/",
+          "badge": "ad8f78a",
+          "note": "Playable web/phone 2.5D build (ad8f78a)"
+        },
+        {
+          "id": "pr-3d-opening",
+          "title": "Puget Roots Full 3D First-Person Opening",
+          "url": "https://fxgaming.github.io/puget-roots-3d-opening/",
+          "badge": "8bfd754",
+          "note": "Playable 3D opening build (8bfd754)"
+        },
+        {
+          "id": "pr-anniversary-launcher",
+          "title": "Shareable Web Launcher (Anniversary Demo)",
+          "url": "https://fxgaming.github.io/pr-60960658b1565484/",
+          "badge": "991e9da",
+          "note": "Protected anniversary launcher (991e9da)"
+        },
+        {
+          "id": "pr-itch",
+          "title": "itch.io Demo Page (Anniversary Demo)",
+          "url": "https://fekutxrx.itch.io/puget-roots-demo",
+          "badge": "991e9da",
+          "note": "Protected itch.io build #2782772 (991e9da)"
+        }
+      ]
+    },
+    {
+      "id": "puget-repos",
+      "name": "Puget Roots — GitHub Repositories",
+      "defaultExpanded": false,
+      "links": [
+        {
+          "id": "repo-main",
+          "title": "Puget Roots Main Repo",
+          "url": "https://github.com/fxgaming/puget-roots",
+          "badge": "GitHub",
+          "note": "Main private game repository"
+        },
+        {
+          "id": "repo-2d-full",
+          "title": "Puget Roots 2D Full Repo",
+          "url": "https://github.com/fxgaming/puget-roots-2d-full",
+          "badge": "43430c9",
+          "note": "Live 2D full GitHub Pages repo (43430c9)"
+        },
+        {
+          "id": "repo-25d",
+          "title": "Puget Roots 2.5D Demo Repo",
+          "url": "https://github.com/fxgaming/puget-roots-25d-demo",
+          "badge": "GitHub",
+          "note": "Live 2.5D demo GitHub Pages repo"
+        },
+        {
+          "id": "repo-3d",
+          "title": "Puget Roots 3D Opening Repo",
+          "url": "https://github.com/fxgaming/puget-roots-3d-opening",
+          "badge": "GitHub",
+          "note": "Live 3D opening GitHub Pages repo"
+        },
+        {
+          "id": "repo-anniversary",
+          "title": "Puget Roots Anniversary Launcher Repo",
+          "url": "https://github.com/fxgaming/pr-60960658b1565484",
+          "badge": "GitHub",
+          "note": "Anniversary launcher hosting repo"
+        }
+      ]
+    },
+    {
+      "id": "puget-docs",
+      "name": "Puget Roots — Pages & Docs",
+      "defaultExpanded": false,
+      "links": [
+        {
+          "id": "doc-storyboard",
+          "title": "Full-Game Storyboard & 10-Location World Preview",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/c71b6669-13eb-46b5-89b6-7708da4f0a83",
+          "badge": "Canvas",
+          "note": "Clickable 10-location walkable map, Combined Pier & foraging guide"
+        },
+        {
+          "id": "doc-patch-notes",
+          "title": "Puget Roots Demo: Final Patch Notes (Dec 13)",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/2e495d20-595c-48c5-b48d-92978ae6af12",
+          "badge": "Canvas",
+          "note": "Final patch notes for Dec 13 build"
+        },
+        {
+          "id": "doc-roadmap",
+          "title": "Roadmap: First Commit to Full Game",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/80d59447-7f34-4f5a-b633-cba5189b4753",
+          "badge": "Canvas",
+          "note": "Full development roadmap"
+        },
+        {
+          "id": "doc-farming",
+          "title": "Farming, Made More Hands-On: Design Plan",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/f6876842-283c-4b9e-9594-f370030e0889",
+          "badge": "Canvas",
+          "note": "Hands-on farming mechanics plan"
+        },
+        {
+          "id": "doc-audit-script",
+          "title": "Puget Roots Demo Script for Audit",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/d8476e8b-ec50-46fb-baf9-79767da18aeb",
+          "badge": "Canvas",
+          "note": "Demo audit walkthrough script"
+        },
+        {
+          "id": "doc-world",
+          "title": "World & Level Design (Draft 1)",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/c339d0b1-a765-43c5-97ba-a9631ca86221",
+          "badge": "Canvas",
+          "note": "World and level design doc"
+        },
+        {
+          "id": "doc-story-bible",
+          "title": "Story Bible (Draft 2)",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/dc4f812b-faaa-4fff-bc6a-f29a68e190df",
+          "badge": "Canvas",
+          "note": "Narrative story bible"
+        },
+        {
+          "id": "doc-art-bible",
+          "title": "Art Bible (v0.2)",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/ea11a0ec-cb4f-444a-9b73-7d406a7fbafd",
+          "badge": "v0.2",
+          "note": "Visual style & art direction bible"
+        },
+        {
+          "id": "doc-sprint",
+          "title": "Sprint Plan to 1.0",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/6942c69d-0c84-4df1-aae4-6207a7aef44c",
+          "badge": "Canvas",
+          "note": "Sprint schedule to v1.0"
+        },
+        {
+          "id": "doc-qa",
+          "title": "QA Test Plan, Balance Baseline & Risks",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/229e4340-7c5d-4bc7-8aa8-c85cbc02405e",
+          "badge": "Canvas",
+          "note": "QA test plan & balance baseline"
+        },
+        {
+          "id": "doc-bubba",
+          "title": "Bubba Game Studio: Design & Production Plan",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/f8a15d38-d015-40ce-bf8d-4b19178161be",
+          "badge": "Canvas",
+          "note": "Studio design & production plan"
+        }
+      ]
+    },
+    {
+      "id": "game-n-research",
+      "name": "Game n & Mobile App Research",
+      "defaultExpanded": false,
+      "links": [
+        {
+          "id": "game-n-101",
+          "title": "Game n — 101 Blueprint",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/2cfb954d-f8db-4cc0-b33b-418923a9957f",
+          "badge": "Canvas",
+          "note": "Interactive 101 blueprint & math lab"
+        },
+        {
+          "id": "app-habits",
+          "title": "Why Phone Apps Become Habits & Why People Pay",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/7e9dc31c-9aec-4401-a800-1d94f9fc426a",
+          "badge": "Canvas",
+          "note": "Mobile app retention & monetization research"
+        }
+      ]
+    },
+    {
+      "id": "anniversary-rocket",
+      "name": "Project Anniversary & Rocket Project",
+      "defaultExpanded": false,
+      "links": [
+        {
+          "id": "anniversary-storyboard",
+          "title": "Project 2: Anniversary Storyboard",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/9a745d99-1743-46df-88e3-9b750269c252",
+          "badge": "Canvas",
+          "note": "Anniversary storyboard page"
+        },
+        {
+          "id": "rocket-storyboard",
+          "title": "Rocket Extraction Game: Economy & Run Storyboard",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/b860875a-ad4b-4152-a523-7ee9695fd3bd",
+          "badge": "Canvas",
+          "note": "Rocket project storyboard draft"
+        }
+      ]
+    },
+    {
+      "id": "learning-sports",
+      "name": "Learning & Sports Pages",
+      "defaultExpanded": false,
+      "links": [
+        {
+          "id": "ku-osu",
+          "title": "Kansas vs Ohio State Live: Stats & Timeline",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/19190b7e-e12b-4955-853c-07a535a914fb",
+          "badge": "Live",
+          "note": "Live game stats, timeline & projection (Chief Bet)"
+        },
+        {
+          "id": "mini-laser",
+          "title": "Mini Laser 101 for Starlink Enterprise",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/a38e9d42-6359-4dc3-ba20-2880debe926a",
+          "badge": "Canvas",
+          "note": "Starlink Enterprise Mini Laser 101 (Chief HC)"
+        },
+        {
+          "id": "starlink-csm",
+          "title": "Starlink CSM Masterclass",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/48c939d2-ea8c-4cd7-91e1-ec66a06e5526",
+          "badge": "Canvas",
+          "note": "Starlink CSM interactive masterclass (Chief HC)"
+        },
+        {
+          "id": "agentic-ai",
+          "title": "Agentic AI Masterclass for Francis",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/ffa1d864-b85b-40f1-8f3a-4d126cd53caf",
+          "badge": "Canvas",
+          "note": "Interactive Agentic AI masterclass"
+        }
+      ]
+    },
+    {
+      "id": "home-personal",
+      "name": "Home & Personal Tools",
+      "defaultExpanded": false,
+      "links": [
+        {
+          "id": "marquee-live",
+          "title": "Marquee · Everett Weekly Chore Tracker",
+          "url": "https://fxgaming.github.io/marquee-chores/",
+          "badge": "LIVE",
+          "note": "Live weekly chore tracker app"
+        },
+        {
+          "id": "marquee-repo",
+          "title": "Marquee Chores Repo",
+          "url": "https://github.com/fxgaming/marquee-chores",
+          "badge": "GitHub",
+          "note": "Marquee chores source repository"
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "projects": 3,
+    "active": 2,
+    "live": 2,
+    "paused": 1,
+    "categories": 7,
+    "links": 31
+  }
+}

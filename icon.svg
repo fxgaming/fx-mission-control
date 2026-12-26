@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="FX Mission">
+  <rect width="180" height="180" fill="#050507"/>
+  <rect x="10" y="10" width="160" height="160" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+  <circle cx="90" cy="90" r="52" fill="none" stroke="#38BDF8" stroke-width="3"/>
+  <circle cx="90" cy="90" r="6" fill="#38BDF8"/>
+  <path d="M90 28 L98 52 H82 Z" fill="#F5F7FA"/>
+  <path d="M48 118 H132" stroke="#F5F7FA" stroke-width="3"/>
+  <path d="M62 118 L90 78 L118 118" fill="none" stroke="#F5F7FA" stroke-width="3"/>
+</svg>

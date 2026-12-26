@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#050507" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="FX Mission" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>FX Mission Control</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true"></div>
+          <div>
+            <p class="eyebrow">FX · MISSION CONTROL</p>
+            <h1>Telemetry</h1>
+          </div>
+        </div>
+        <div class="sync-block">
+          <div class="sync-row">
+            <span class="live-dot" id="liveDot" aria-hidden="true"></span>
+            <span class="sync-label" id="syncLabel">SYNC 2.0s</span>
+            <span class="sync-sep">·</span>
+            <span class="sync-time" id="syncTime">--:--:-- PT</span>
+          </div>
+          <div class="sync-hairline" aria-hidden="true"><span id="syncHairline"></span></div>
+        </div>
+        <div class="top-actions">
+          <button type="button" class="btn" id="pauseBtn" aria-pressed="false">Pause</button>
+          <button type="button" class="btn" id="refreshBtn">Refresh</button>
+          <button type="button" class="btn btn-accent" id="quickBtn">Quick Update</button>
+        </div>
+        <dl class="counts">
+          <div><dt>Active</dt><dd id="countActive">0</dd></div>
+          <div><dt>Live</dt><dd id="countLive">0</dd></div>
+          <div><dt>Links</dt><dd id="countLinks">0</dd></div>
+        </dl>
+      </header>
+
+      <main>
+        <section class="section" aria-labelledby="workstreamsTitle">
+          <div class="section-head">
+            <h2 id="workstreamsTitle">Active Workstreams</h2>
+            <p class="section-meta" id="workstreamMeta">Awaiting first sync</p>
+          </div>
+          <div class="project-grid" id="projectGrid"></div>
+        </section>
+
+        <section class="section" aria-labelledby="linksTitle">
+          <div class="section-head">
+            <h2 id="linksTitle">Directory</h2>
+            <div class="dir-tools">
+              <button type="button" class="btn btn-small" id="expandAllBtn">Expand All</button>
+              <button type="button" class="btn btn-small" id="collapseAllBtn">Collapse All</button>
+            </div>
+          </div>
+          <label class="search">
+            <span class="sr-only">Search links</span>
+            <input id="searchInput" type="search" placeholder="Search links, notes, versions…" autocomplete="off" />
+          </label>
+          <div id="categoryList"></div>
+        </section>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" hidden>Copied</div>
+
+    <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+    <aside class="drawer" id="drawer" hidden aria-labelledby="drawerTitle">
+      <div class="drawer-head">
+        <h2 id="drawerTitle">Quick Update</h2>
+        <button type="button" class="btn" id="closeDrawerBtn">Close</button>
+      </div>
+      <p class="muted">GitHub Pages is read-only. Status updates land in <code>status.json</code>.</p>
+      <form id="projectForm" class="stack">
+        <label>Project
+          <select id="projectSelect"></select>
+        </label>
+        <label>Status
+          <select id="statusSelect">
+            <option>LIVE</option>
+            <option>IN PROGRESS</option>
+            <option>VERIFYING</option>
+            <option>HOLDING</option>
+            <option>PAUSED</option>
+          </select>
+        </label>
+        <label>Overall %
+          <input id="overallInput" type="number" min="0" max="100" step="1" />
+        </label>
+        <label>ETA
+          <input id="etaInput" type="text" />
+        </label>
+        <label>Status note
+          <input id="noteInput" type="text" />
+        </label>
+        <button type="submit" class="btn btn-accent">Save project</button>
+      </form>
+      <form id="linkForm" class="stack">
+        <h3>Add link</h3>
+        <label>Category
+          <select id="categorySelect"></select>
+        </label>
+        <label>Title
+          <input id="linkTitle" type="text" required />
+        </label>
+        <label>URL
+          <input id="linkUrl" type="url" required />
+        </label>
+        <label>Badge
+          <input id="linkBadge" type="text" />
+        </label>
+        <label>Note
+          <input id="linkNote" type="text" />
+        </label>
+        <button type="submit" class="btn">Add link</button>
+      </form>
+    </aside>
+
+    <script src="./assets/app.js" type="module"></script>
+  </body>
+</html>
