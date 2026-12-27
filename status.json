@@ -1,35 +1,35 @@
 {
   "title": "FX Mission Control",
-  "updatedAt": "2026-12-26T15:04:35.000Z",
+  "updatedAt": "2026-12-27T20:06:32.000Z",
   "projects": [
     {
       "id": "puget-roots-2d-full",
       "name": "Puget Roots 2D Full (Seamless 100×41)",
-      "status": "LIVE",
-      "statusNote": "COMPLETE · Live @ cccc2c2 (UI/graphics polish, Bag fix & flush bridge banks)",
-      "overall": 100,
-      "eta": "COMPLETE",
-      "liveRef": "cccc2c2",
+      "status": "IN PROGRESS",
+      "statusNote": "Live @ fccbc7e · Auditing Anniversary Demo (991e9da) carbon-copy overhaul",
+      "overall": 15,
+      "eta": "~1:15 PM PT",
+      "liveRef": "fccbc7e",
       "stages": [
         {
-          "id": "startup-hotbar",
-          "name": "Live 4-Beat Startup & Hotbar Fix",
-          "progress": 100
+          "id": "team-audit",
+          "name": "Team Audit & Carbon-Copy Plan (3/7 in)",
+          "progress": 43
         },
         {
-          "id": "bridge-audit",
-          "name": "Full-Map Bridge Audit",
-          "progress": 100
+          "id": "asset-story-swap",
+          "name": "Anniversary Master Asset & Story Swap",
+          "progress": 0
         },
         {
-          "id": "bridge-layering",
-          "name": "Cedar Lane & South Woods Bridge Layering Fix",
-          "progress": 100
+          "id": "verification",
+          "name": "Verification (UI/UX, QA & Test Bot 1)",
+          "progress": 0
         },
         {
-          "id": "ui-qa",
-          "name": "UI/UX & QA Verification",
-          "progress": 100
+          "id": "live-publish",
+          "name": "Live Publish",
+          "progress": 0
         }
       ]
     },
@@ -37,14 +37,14 @@
       "id": "marquee-everett-chores",
       "name": "Marquee · Everett Weekly Chore Tracker",
       "status": "LIVE",
-      "statusNote": "COMPLETE · Live @ 02b52dd (Nightly Dishes + Fran & Sofa 50/50 schedule)",
+      "statusNote": "COMPLETE · Private repo fxgaming/marquee-chores @ a180f45",
       "overall": 100,
       "eta": "COMPLETE",
-      "liveRef": "marquee-chores",
+      "liveRef": "a180f45",
       "stages": [
         {
           "id": "floor-plan",
-          "name": "Exact Stepped Floor Plan Spec",
+          "name": "Tracker Spec",
           "progress": 100
         },
         {
@@ -88,10 +88,10 @@
       "links": [
         {
           "id": "pr-2d-full",
-          "title": "Puget Roots 2D Seamless Full Build (cccc2c2)",
-          "url": "https://fxgaming.github.io/puget-roots-2d-full/?v=cccc2c2",
-          "badge": "cccc2c2",
-          "note": "Latest 2D seamless full build (cccc2c2 UI/graphics polish, Bag fix & flush creek banks)"
+          "title": "Puget Roots 2D Seamless Full Build (fccbc7e)",
+          "url": "https://fxgaming.github.io/puget-roots-2d-full/?v=fccbc7e",
+          "badge": "fccbc7e",
+          "note": "Latest 2D seamless full build (fccbc7e All-2D realism, aligned stairs, 3× seasonal grass & 20 long-grass props)"
         },
         {
           "id": "pr-25d",
@@ -139,8 +139,8 @@
           "id": "repo-2d-full",
           "title": "Puget Roots 2D Full Repo",
           "url": "https://github.com/fxgaming/puget-roots-2d-full",
-          "badge": "43430c9",
-          "note": "Live 2D full GitHub Pages repo (58f3497)"
+          "badge": "99e6f83",
+          "note": "Live 2D full GitHub Pages repo (99e6f83, build fccbc7e)"
         },
         {
           "id": "repo-25d",
@@ -170,6 +170,27 @@
       "name": "Puget Roots — Pages & Docs",
       "defaultExpanded": false,
       "links": [
+        {
+          "id": "doc-pixel-bible",
+          "title": "Original Pixel-Art Master Asset Bible",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/1f0e862b-b255-4508-a912-e01dc55b35b2",
+          "badge": "8 pages",
+          "note": "8 pages, includes 20 Long Grass & 3× Seasonal Grass"
+        },
+        {
+          "id": "doc-ghibli-bible",
+          "title": "Studio Ghibli Master Asset Bible",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/080337b5-2904-41a5-95f4-fb694dea0c55",
+          "badge": "6 pages",
+          "note": "Interactive 6-page Studio Ghibli Master Asset Bible"
+        },
+        {
+          "id": "doc-capex",
+          "title": "CapEx Ledger",
+          "url": "https://cursor.com/canvas/store-cfc0e43e-c648-4006-a087-f347506468ec/fb2e55f5-3482-438e-8e1a-822e8633e87a",
+          "badge": "Canvas",
+          "note": "Interactive CapEx and compute ledger"
+        },
         {
           "id": "doc-storyboard",
           "title": "Full-Game Storyboard & 10-Location World Preview",
@@ -342,8 +363,8 @@
           "id": "marquee-repo",
           "title": "Marquee Chores Repo",
           "url": "https://github.com/fxgaming/marquee-chores",
-          "badge": "GitHub",
-          "note": "Marquee chores source repository"
+          "badge": "a180f45",
+          "note": "Private Marquee chores source repository (a180f45)"
         }
       ]
     }
@@ -351,9 +372,9 @@
   "counts": {
     "projects": 3,
     "active": 2,
-    "live": 2,
+    "live": 1,
     "paused": 1,
     "categories": 7,
-    "links": 31
+    "links": 34
   }
 }
