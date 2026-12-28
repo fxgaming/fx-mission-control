@@ -1,35 +1,35 @@
 {
   "title": "FX Mission Control",
-  "updatedAt": "2026-12-27T20:06:32.000Z",
+  "updatedAt": "2026-12-28T05:26:09.000Z",
   "projects": [
     {
       "id": "puget-roots-2d-full",
       "name": "Puget Roots 2D Full (Seamless 100×41)",
-      "status": "IN PROGRESS",
-      "statusNote": "Live @ fccbc7e · Auditing Anniversary Demo (991e9da) carbon-copy overhaul",
-      "overall": 15,
-      "eta": "~1:15 PM PT",
-      "liveRef": "fccbc7e",
+      "status": "LIVE",
+      "statusNote": "COMPLETE · Live @ 1ad268f · Anniversary Demo carbon copy with Nora & Rowan, Alderbrook Farm, Mossbay · Active build Paused",
+      "overall": 100,
+      "eta": "COMPLETE",
+      "liveRef": "1ad268f",
       "stages": [
         {
           "id": "team-audit",
-          "name": "Team Audit & Carbon-Copy Plan (3/7 in)",
-          "progress": 43
+          "name": "Team Audit & Carbon-Copy Plan",
+          "progress": 100
         },
         {
           "id": "asset-story-swap",
           "name": "Anniversary Master Asset & Story Swap",
-          "progress": 0
+          "progress": 100
         },
         {
           "id": "verification",
           "name": "Verification (UI/UX, QA & Test Bot 1)",
-          "progress": 0
+          "progress": 100
         },
         {
           "id": "live-publish",
           "name": "Live Publish",
-          "progress": 0
+          "progress": 100
         }
       ]
     },
@@ -88,10 +88,10 @@
       "links": [
         {
           "id": "pr-2d-full",
-          "title": "Puget Roots 2D Seamless Full Build (fccbc7e)",
-          "url": "https://fxgaming.github.io/puget-roots-2d-full/?v=fccbc7e",
-          "badge": "fccbc7e",
-          "note": "Latest 2D seamless full build (fccbc7e All-2D realism, aligned stairs, 3× seasonal grass & 20 long-grass props)"
+          "title": "Puget Roots 2D Anniversary Demo Carbon Copy (1ad268f)",
+          "url": "https://fxgaming.github.io/puget-roots-2d-full/?v=1ad268f",
+          "badge": "1ad268f",
+          "note": "Live 2D Anniversary Demo carbon copy (1ad268f) with Nora & Rowan, Alderbrook Farm, Mossbay"
         },
         {
           "id": "pr-25d",
@@ -139,8 +139,8 @@
           "id": "repo-2d-full",
           "title": "Puget Roots 2D Full Repo",
           "url": "https://github.com/fxgaming/puget-roots-2d-full",
-          "badge": "99e6f83",
-          "note": "Live 2D full GitHub Pages repo (99e6f83, build fccbc7e)"
+          "badge": "d55ba95",
+          "note": "Live 2D full GitHub Pages repo (d55ba95, build 1ad268f)"
         },
         {
           "id": "repo-25d",
@@ -371,8 +371,8 @@
   ],
   "counts": {
     "projects": 3,
-    "active": 2,
-    "live": 1,
+    "active": 0,
+    "live": 2,
     "paused": 1,
     "categories": 7,
     "links": 34
