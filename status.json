@@ -1,15 +1,15 @@
 {
   "title": "FX Mission Control",
-  "updatedAt": "2026-12-28T15:56:50.000Z",
+  "updatedAt": "2026-12-28T18:36:50.000Z",
   "projects": [
     {
       "id": "puget-roots-2d-full",
       "name": "Puget Roots 2D Full (Seamless 100×41)",
       "status": "PAUSED",
-      "statusNote": "COMPLETE · Live @ 727812b · Wave 4 Story & Graphics (S1–S8 + M1–M11, M16) · Shipped Dec 28, 2026 PT · Paused",
+      "statusNote": "COMPLETE · Live @ 2cab147 · Full Studio Sprint · 1,021/1,021 tests · Shipped Dec 28, 2026 PT · Paused",
       "overall": 100,
       "eta": "COMPLETE",
-      "liveRef": "727812b",
+      "liveRef": "2cab147",
       "stages": [
         {
           "id": "team-audit",
@@ -88,10 +88,10 @@
       "links": [
         {
           "id": "pr-2d-full",
-          "title": "Puget Roots 2D Full Story & Graphics (727812b)",
-          "url": "https://fxgaming.github.io/puget-roots-2d-full/?v=727812b",
-          "badge": "727812b",
-          "note": "Live 2D Story & Graphics build (727812b, S1–S8 + M1–M11, M16), shipped Dec 28, 2026 PT"
+          "title": "Puget Roots 2D Full Studio Sprint (2cab147)",
+          "url": "https://fxgaming.github.io/puget-roots-2d-full/?v=2cab147",
+          "badge": "2cab147",
+          "note": "Live 2D Full Studio Sprint build (2cab147, 1,021/1,021 tests), shipped Dec 28, 2026 PT"
         },
         {
           "id": "pr-25d",
@@ -139,8 +139,8 @@
           "id": "repo-2d-full",
           "title": "Puget Roots 2D Full Repo",
           "url": "https://github.com/fxgaming/puget-roots-2d-full",
-          "badge": "3c28a70",
-          "note": "Live 2D full GitHub Pages repo (3c28a70, build 727812b)"
+          "badge": "489c3d9",
+          "note": "Live 2D full GitHub Pages repo (489c3d9, build 2cab147)"
         },
         {
           "id": "repo-25d",
