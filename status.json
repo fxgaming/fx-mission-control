@@ -1,15 +1,15 @@
 {
   "title": "FX Mission Control",
-  "updatedAt": "2026-12-28T05:26:09.000Z",
+  "updatedAt": "2026-12-28T15:56:50.000Z",
   "projects": [
     {
       "id": "puget-roots-2d-full",
       "name": "Puget Roots 2D Full (Seamless 100×41)",
-      "status": "LIVE",
-      "statusNote": "COMPLETE · Live @ 1ad268f · Anniversary Demo carbon copy with Nora & Rowan, Alderbrook Farm, Mossbay · Active build Paused",
+      "status": "PAUSED",
+      "statusNote": "COMPLETE · Live @ 727812b · Wave 4 Story & Graphics (S1–S8 + M1–M11, M16) · Shipped Dec 28, 2026 PT · Paused",
       "overall": 100,
       "eta": "COMPLETE",
-      "liveRef": "1ad268f",
+      "liveRef": "727812b",
       "stages": [
         {
           "id": "team-audit",
@@ -88,10 +88,10 @@
       "links": [
         {
           "id": "pr-2d-full",
-          "title": "Puget Roots 2D Anniversary Demo Carbon Copy (1ad268f)",
-          "url": "https://fxgaming.github.io/puget-roots-2d-full/?v=1ad268f",
-          "badge": "1ad268f",
-          "note": "Live 2D Anniversary Demo carbon copy (1ad268f) with Nora & Rowan, Alderbrook Farm, Mossbay"
+          "title": "Puget Roots 2D Full Story & Graphics (727812b)",
+          "url": "https://fxgaming.github.io/puget-roots-2d-full/?v=727812b",
+          "badge": "727812b",
+          "note": "Live 2D Story & Graphics build (727812b, S1–S8 + M1–M11, M16), shipped Dec 28, 2026 PT"
         },
         {
           "id": "pr-25d",
@@ -139,8 +139,8 @@
           "id": "repo-2d-full",
           "title": "Puget Roots 2D Full Repo",
           "url": "https://github.com/fxgaming/puget-roots-2d-full",
-          "badge": "d55ba95",
-          "note": "Live 2D full GitHub Pages repo (d55ba95, build 1ad268f)"
+          "badge": "3c28a70",
+          "note": "Live 2D full GitHub Pages repo (3c28a70, build 727812b)"
         },
         {
           "id": "repo-25d",
@@ -372,8 +372,8 @@
   "counts": {
     "projects": 3,
     "active": 0,
-    "live": 2,
-    "paused": 1,
+    "live": 1,
+    "paused": 2,
     "categories": 7,
     "links": 34
   }
