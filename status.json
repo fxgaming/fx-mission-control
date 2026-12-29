@@ -1,15 +1,15 @@
 {
   "title": "FX Mission Control",
-  "updatedAt": "2026-12-28T18:36:50.000Z",
+  "updatedAt": "2026-12-29T03:18:27.000Z",
   "projects": [
     {
       "id": "puget-roots-2d-full",
       "name": "Puget Roots 2D Full (Seamless 100×41)",
       "status": "PAUSED",
-      "statusNote": "COMPLETE · Live @ 2cab147 · Full Studio Sprint · 1,021/1,021 tests · Shipped Dec 28, 2026 PT · Paused",
+      "statusNote": "COMPLETE · Live @ c78884d · Day 1 Adventure + Mossbay Cove · 1,084/1,084 tests · Shipped Dec 28, 2026 PT · Paused",
       "overall": 100,
       "eta": "COMPLETE",
-      "liveRef": "2cab147",
+      "liveRef": "c78884d",
       "stages": [
         {
           "id": "team-audit",
@@ -88,10 +88,10 @@
       "links": [
         {
           "id": "pr-2d-full",
-          "title": "Puget Roots 2D Full Studio Sprint (2cab147)",
-          "url": "https://fxgaming.github.io/puget-roots-2d-full/?v=2cab147",
-          "badge": "2cab147",
-          "note": "Live 2D Full Studio Sprint build (2cab147, 1,021/1,021 tests), shipped Dec 28, 2026 PT"
+          "title": "Puget Roots 2D Day 1 Adventure + Mossbay Cove (c78884d)",
+          "url": "https://fxgaming.github.io/puget-roots-2d-full/?v=c78884d",
+          "badge": "c78884d",
+          "note": "Live 2D Day 1 Adventure + Mossbay Cove build (c78884d, 1,084/1,084 tests), shipped Dec 28, 2026 PT"
         },
         {
           "id": "pr-25d",
@@ -139,8 +139,8 @@
           "id": "repo-2d-full",
           "title": "Puget Roots 2D Full Repo",
           "url": "https://github.com/fxgaming/puget-roots-2d-full",
-          "badge": "489c3d9",
-          "note": "Live 2D full GitHub Pages repo (489c3d9, build 2cab147)"
+          "badge": "ce5cbce",
+          "note": "Live 2D full GitHub Pages repo (ce5cbce, build c78884d)"
         },
         {
           "id": "repo-25d",
